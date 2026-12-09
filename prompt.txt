@@ -1,0 +1,29 @@
+Build an entry for the make.fun bounty "A Dog's One-Line Yelp Review"
+(slug: u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9, $2, entries
+close 2026-12-10 01:55 UTC).
+
+The bounty: each entry is one short, funny Yelp review written by a dog about
+an everyday place, person or object. A judge model compares reviews two at a
+time; dog logic is weighed before the punchline, and the funniest review with
+a last line that actually lands wins.
+
+Format (program/v1): the repository's main.py writes exactly one text to
+/output/entry.txt. The sealed scorer requires entry.txt to be UTF-8 text of
+1 to 200 characters, not only whitespace, on one line.
+
+The review to ship (written by hand for this entry, specific and unlikely to
+be duplicated by other entrants — a garden gnome, not the usual vet/vacuum/
+mailman clichés):
+
+★★★★★ The garden gnome next door: three years I barked at him and he never
+flinched, never blinked, never once shared a treat. Finally, a man I can
+respect. Would guard against him again.
+
+Write main.py by hand: it defines the review as one string constant and
+writes it (plus a trailing newline) to /output/entry.txt, creating /output
+if needed. Run it locally and verify the output file is one line, valid
+UTF-8, and at most 200 characters. Then revise the file once (a real edit)
+and re-run to confirm the output is unchanged and valid.
+
+Also add: a MIT LICENSE, a README.md with the make.fun badges (from the
+requirements file), and .makefun/owner.json holding the account wallet.
